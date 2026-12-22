@@ -1,0 +1,7 @@
+label,run_id,sent_events,unique_documents,elapsed_seconds,documents_per_second
+workers_1_run_1,bench-4acc55ea-562d-4b22-a83d-6aef8016160e,1000,1000,52.244,19.141
+workers_2_run_1,bench-6018a25a-eec0-47c2-a1ff-05a2fa237eab,1000,1000,40.296,24.817
+workers_2_run_2,bench-b0dd963d-88cd-40a9-afd4-5e4c361f990e,1000,1000,39.607,25.248
+workers_2_run_3,bench-44ab7f17-3c11-4c53-a197-e0e71d889281,1000,1000,39.388,25.389
+workers_1_run_2,bench-f3a33b8a-dade-4e55-b085-ba700ef99ece,1000,1000,50.497,19.803
+workers_1_run_3,bench-1eeab82a-060a-49b8-86f6-986ea4493810,1000,1000,50.922,19.638
