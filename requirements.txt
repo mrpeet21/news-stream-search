@@ -1,0 +1,7 @@
+confluent-kafka==2.8.0
+qdrant-client==1.13.3
+sentence-transformers==3.4.1
+transformers==4.48.3
+streamlit==1.42.2
+pandas==2.2.3
+numpy==2.2.3
